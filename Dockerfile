@@ -19,9 +19,9 @@ RUN npm install --global npm@$NPM_VERSION corepack@$COREPACK_VERSION \
     && corepack prepare pnpm@$PNPM_VERSION --activate
 
 # renovate: datasource=apk packageName=py3-pip versioning=loose
-ENV PIP_APK_VERSION="26.1.2-r1"
+ENV PIP_APK_VERSION="26.2.1-r1"
 # renovate: datasource=apk packageName=git versioning=loose
-ENV GIT_APK_VERSION="2.54.1-r0"
+ENV GIT_APK_VERSION="2.56.1-r0"
 # renovate: datasource=apk packageName=su-exec versioning=loose
 ENV SU_EXEC_APK_VERSION="0.3-r0"
 RUN apk add --update --no-cache \
