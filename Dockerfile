@@ -13,7 +13,7 @@ ENV NPM_VERSION="12.2.3"
 # renovate: datasource=npm depName=corepack
 ENV COREPACK_VERSION="0.37.0"
 # renovate: datasource=npm depName=pnpm
-ENV PNPM_VERSION="12.26.0"
+ENV PNPM_VERSION="12.28.0"
 RUN npm install --global npm@$NPM_VERSION corepack@$COREPACK_VERSION \
     && corepack enable \
     && corepack prepare pnpm@$PNPM_VERSION --activate
